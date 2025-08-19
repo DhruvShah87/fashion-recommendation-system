@@ -1,0 +1,6 @@
+myenv/
+fashion-dataset/
+backup/
+embeddings.pkl
+.idea/
+uploads/
